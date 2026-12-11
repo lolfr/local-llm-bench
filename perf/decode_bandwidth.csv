@@ -1,0 +1,7 @@
+model,architecture,quantisation,gb_read_per_token,decode_tok_s,runtime,measured_on,in_fit,note
+bonsai-8b,dense (qwen3),q2_0 packed (custom fork type),2.18,40.5,llama.cpp fork (llama-server),2026-09-10,1,GB = GGUF file size (2 182 184 672 bytes)
+bonsai-27b,dense (qwen35),q2_0 packed (custom fork type),7.2,10.9,llama.cpp fork (llama-server),2026-09-10,1,GB = GGUF file size
+qwen3.5-9b,dense,as served by Ollama,5.8,18.4,Ollama,2026-09-18,1,GB = size reported by Ollama
+bonsai-8b,dense (qwen3),q2_0 packed (custom fork type),2.18,42.3,llama.cpp fork (llama-server),2026-09-18,1,repeat measurement (speculative-decoding baseline run)
+bonsai-27b,dense (qwen35),q2_0 packed (custom fork type),7.2,11.5,llama.cpp fork (llama-server),2026-09-18,1,repeat measurement (prefix-cache bench)
+gemma4-26b-a4b,MoE (~4B active),Q4_K_M,,31,Ollama,2026-09-19,0,out-of-sample check: 29-33 tok/s measured; GB/token of a MoE not measured (pre-registered estimate 3.0-4.5 GB)

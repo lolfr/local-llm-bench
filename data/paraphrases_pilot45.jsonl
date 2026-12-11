@@ -1,0 +1,45 @@
+{"id":"P-ART-1","cat":"direct","utterance":"Mets du Nina Simone dans le salon","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-2","cat":"poli","utterance":"Est-ce que tu pourrais mettre du Nina Simone dans le salon s'il te plaît","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-3","cat":"question","utterance":"Tu peux me passer du Nina Simone au salon ?","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-4","cat":"elliptique","utterance":"Nina Simone, salon","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-5","cat":"hesitant","utterance":"euh mets... enfin du Nina Simone dans le salon quoi","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-6","cat":"indirect","utterance":"J'aimerais bien écouter du Nina Simone au salon","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-7","cat":"simplifie","utterance":"musique Nina Simone salon","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-8","cat":"enfantin","utterance":"Je veux du Nina Simone dans le salon !","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-ART-9","cat":"familier","utterance":"Balance du Nina Simone au salon","expect":{"action":"play","kind":"artist","query":["nina simone"],"zones":["salon"]}}
+{"id":"P-GEN-1","cat":"direct","utterance":"Mets du jazz","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-2","cat":"poli","utterance":"Est-ce que tu pourrais mettre du jazz s'il te plaît","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-3","cat":"question","utterance":"Tu peux mettre du jazz ?","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-4","cat":"elliptique","utterance":"du jazz","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-5","cat":"hesitant","utterance":"euh... du jazz je pense","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-6","cat":"indirect","utterance":"J'aimerais bien du jazz","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-7","cat":"simplifie","utterance":"toi mettre jazz","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-8","cat":"enfantin","utterance":"Je veux du jazz !","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-GEN-9","cat":"familier","utterance":"Balance du jazz","expect":{"action":"play","kind":"genre","query":["jazz"]}}
+{"id":"P-VOL-1","cat":"direct","utterance":"Monte le son","expect":{"action":"volume"}}
+{"id":"P-VOL-2","cat":"poli","utterance":"Est-ce que tu pourrais monter le son s'il te plaît","expect":{"action":"volume"}}
+{"id":"P-VOL-3","cat":"question","utterance":"Tu peux monter le son ?","expect":{"action":"volume"}}
+{"id":"P-VOL-4","cat":"elliptique","utterance":"plus fort","expect":{"action":"volume"}}
+{"id":"P-VOL-5","cat":"hesitant","utterance":"euh... un peu plus fort la","expect":{"action":"volume"}}
+{"id":"P-VOL-6","cat":"indirect","utterance":"On entend rien","expect":{"action":"volume"}}
+{"id":"P-VOL-7","cat":"simplifie","utterance":"son plus fort","expect":{"action":"volume"}}
+{"id":"P-VOL-8","cat":"enfantin","utterance":"Plus fort !","expect":{"action":"volume"}}
+{"id":"P-VOL-9","cat":"familier","utterance":"Pousse le son","expect":{"action":"volume"}}
+{"id":"P-STO-1","cat":"direct","utterance":"Arrete la musique","expect":{"action":"stop"}}
+{"id":"P-STO-2","cat":"poli","utterance":"Est-ce que tu pourrais arreter la musique s'il te plaît","expect":{"action":"stop"}}
+{"id":"P-STO-3","cat":"question","utterance":"Tu peux arreter la musique ?","expect":{"action":"stop"}}
+{"id":"P-STO-4","cat":"elliptique","utterance":"stop","expect":{"action":"stop"}}
+{"id":"P-STO-5","cat":"hesitant","utterance":"euh... coupe ca la musique","expect":{"action":"stop"}}
+{"id":"P-STO-6","cat":"indirect","utterance":"Ca suffit la musique","expect":{"action":"stop"}}
+{"id":"P-STO-7","cat":"simplifie","utterance":"musique stop","expect":{"action":"stop"}}
+{"id":"P-STO-8","cat":"enfantin","utterance":"Arrete !","expect":{"action":"stop"}}
+{"id":"P-STO-9","cat":"familier","utterance":"Eteins la musique","expect":{"action":"stop"}}
+{"id":"P-MOO-1","cat":"direct","utterance":"Mets quelque chose de calme pour me detendre","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-2","cat":"poli","utterance":"Est-ce que tu pourrais mettre quelque chose de calme pour me detendre","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-3","cat":"question","utterance":"Tu peux mettre un truc calme pour se detendre ?","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-4","cat":"elliptique","utterance":"un truc calme pour se detendre","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-5","cat":"hesitant","utterance":"euh... quelque chose de tranquille pour me detendre","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-6","cat":"indirect","utterance":"J'aimerais me detendre un peu","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-7","cat":"simplifie","utterance":"musique calme detente","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-8","cat":"enfantin","utterance":"Je veux un truc doux pour me detendre !","expect":{"action":"play","kind":"mood","mood":"detente"}}
+{"id":"P-MOO-9","cat":"familier","utterance":"Mets un truc peinard pour decompresser","expect":{"action":"play","kind":"mood","mood":"detente"}}

@@ -1,0 +1,63 @@
+{"id":"B01","cat":"base","utterance":"Joue moi Jolene dans le salon","expect":{"action":"play","kind":"song","query":["jolene"],"artist":null,"zones":["salon"]}}
+{"id":"B02","cat":"base","utterance":"Fais moi écouter du Beyoncé","expect":{"action":"play","kind":"artist","query":["beyonce"],"artist":null,"zones":null}}
+{"id":"B03","cat":"base","utterance":"Mets de la musique pour m'aider à m'endormir","expect":{"action":"play","kind":"mood","mood":"sommeil","zones":null}}
+{"id":"S01","cat":"song","utterance":"Mets Bohemian Rhapsody","expect":{"action":"play","kind":"song","query":["bohemian rhapsody"],"artist":null,"zones":null}}
+{"id":"S02","cat":"song","utterance":"Joue Bad Guy de Billie Eilish dans la cuisine","expect":{"action":"play","kind":"song","query":["bad guy"],"artist":["billie eilish"],"zones":["cuisine"]}}
+{"id":"S03","cat":"song","utterance":"Je veux entendre La Vie en rose","expect":{"action":"play","kind":"song","query":["la vie en rose"],"artist":null,"zones":null}}
+{"id":"S04","cat":"song","utterance":"Lance Hallelujah, la version de Jeff Buckley","expect":{"action":"play","kind":"song","query":["hallelujah"],"artist":["jeff buckley"],"zones":null}}
+{"id":"S05","cat":"song","utterance":"Tu peux me passer Take Five ?","expect":{"action":"play","kind":"song","query":["take five"],"artist":null,"zones":null}}
+{"id":"S06","cat":"song","utterance":"Le morceau Clair de lune de Debussy, dans le bureau s'il te plaît","expect":{"action":"play","kind":"song","query":["clair de lune"],"artist":["debussy","claude debussy"],"zones":["bureau"]}}
+{"id":"A01","cat":"artist","utterance":"Mets du Radiohead","expect":{"action":"play","kind":"artist","query":["radiohead"],"artist":null,"zones":null}}
+{"id":"A02","cat":"artist","utterance":"Un peu de Miles Davis dans le salon","expect":{"action":"play","kind":"artist","query":["miles davis"],"artist":null,"zones":["salon"]}}
+{"id":"A03","cat":"artist","utterance":"Fais tourner Daft Punk partout","expect":{"action":"play","kind":"artist","query":["daft punk"],"artist":null,"zones":["partout"]}}
+{"id":"A04","cat":"artist","utterance":"J'ai envie d'écouter Nina Simone","expect":{"action":"play","kind":"artist","query":["nina simone"],"artist":null,"zones":null}}
+{"id":"A05","cat":"artist","utterance":"De la Brassens dans la cuisine","expect":{"action":"play","kind":"artist","query":["brassens","georges brassens"],"artist":null,"zones":["cuisine"]}}
+{"id":"AL01","cat":"album","utterance":"Mets l'album OK Computer","expect":{"action":"play","kind":"album","query":["ok computer"],"artist":null,"zones":null}}
+{"id":"AL02","cat":"album","utterance":"Joue Rumours de Fleetwood Mac en entier dans le salon","expect":{"action":"play","kind":"album","query":["rumours"],"artist":["fleetwood mac"],"zones":["salon"]}}
+{"id":"AL03","cat":"album","utterance":"Le dernier album de Rosalía","expect":{"action":"play","kind":"album","query":["dernier album","le dernier album","rosalia"],"artist":["rosalia"],"zones":null}}
+{"id":"P01","cat":"playlist","utterance":"Lance ma playlist Dimanche matin","expect":{"action":"play","kind":"playlist","query":["dimanche matin"],"artist":null,"zones":null}}
+{"id":"P02","cat":"playlist","utterance":"Mets la playlist Cuisine du soir dans la cuisine","expect":{"action":"play","kind":"playlist","query":["cuisine du soir"],"artist":null,"zones":["cuisine"]}}
+{"id":"G01","cat":"genre","utterance":"Joue moi du punk rock dans la chambre","expect":{"action":"play","kind":"genre","query":["punk rock"],"artist":null,"zones":["chambre"]}}
+{"id":"G02","cat":"genre","utterance":"Du jazz, doucement","expect":{"action":"play","kind":"genre","query":["jazz"],"artist":null,"zones":null}}
+{"id":"G03","cat":"genre","utterance":"Mets de la musique classique sur la terrasse","expect":{"action":"play","kind":"genre","query":["classique","musique classique"],"artist":null,"zones":["terrasse"]}}
+{"id":"G04","cat":"genre","utterance":"Un peu de bossa nova pour le dîner","expect":{"action":"play","kind":"genre","query":["bossa nova"],"artist":null,"zones":null}}
+{"id":"M01","cat":"mood","utterance":"J'ai besoin de me concentrer, mets quelque chose dans le bureau","expect":{"action":"play","kind":"mood","mood":"concentration","zones":["bureau"]}}
+{"id":"M02","cat":"mood","utterance":"Réveille moi en musique","expect":{"action":"play","kind":"mood","mood":"reveil","zones":null}}
+{"id":"M03","cat":"mood","utterance":"On fait la fête ce soir, mets l'ambiance dans le salon et la cuisine","expect":{"action":"play","kind":"mood","mood":"fete","zones":["salon","cuisine"]}}
+{"id":"M04","cat":"mood","utterance":"Quelque chose de calme pour me détendre","expect":{"action":"play","kind":"mood","mood":"detente","zones":null}}
+{"id":"M05","cat":"mood","utterance":"De la musique pour ma séance de sport","expect":{"action":"play","kind":"mood","mood":"sport","zones":null}}
+{"id":"M06","cat":"mood","utterance":"Je vais me coucher, mets un truc doux dans la chambre","expect":{"action":"play","kind":"mood","mood":"sommeil","zones":["chambre"]}}
+{"id":"Z01","cat":"zones","utterance":"Mets Jolene dans le séjour","expect":{"action":"play","kind":"song","query":["jolene"],"zones":["salon"]}}
+{"id":"Z02","cat":"zones","utterance":"Joue du Björk dans la chambre à coucher","expect":{"action":"play","kind":"artist","query":["bjork"],"zones":["chambre"]}}
+{"id":"Z03","cat":"zones","utterance":"Mets Jolene dans le salon et dans la cuisine","expect":{"action":"play","kind":"song","query":["jolene"],"zones":["salon","cuisine"]}}
+{"id":"Z04","cat":"zones","utterance":"Du Nirvana dans toute la maison","expect":{"action":"play","kind":"artist","query":["nirvana"],"zones":["partout"]}}
+{"id":"Z05","cat":"zones","utterance":"Joue Jolene dans le living","expect":{"action":"play","kind":"song","query":["jolene"],"zones":["salon"]}}
+{"id":"Z06","cat":"zones","utterance":"Un peu de Chopin, mais pas dans la chambre, dans le bureau","expect":{"action":"play","kind":"artist","query":["chopin"],"zones":["bureau"]}}
+{"id":"C01","cat":"controle","utterance":"Pause","expect":{"action":"pause"}}
+{"id":"C02","cat":"controle","utterance":"Mets sur pause la musique","expect":{"action":"pause"}}
+{"id":"C03","cat":"controle","utterance":"Suivant","expect":{"action":"next"}}
+{"id":"C04","cat":"controle","utterance":"Passe cette chanson, je n'aime pas","expect":{"action":"next"}}
+{"id":"C05","cat":"controle","utterance":"Reviens au morceau d'avant","expect":{"action":"previous"}}
+{"id":"C06","cat":"controle","utterance":"Arrête la musique","expect":{"action":"stop"}}
+{"id":"C07","cat":"controle","utterance":"Reprends la lecture","expect":{"action":"resume"}}
+{"id":"C08","cat":"controle","utterance":"Coupe le son dans la cuisine","expect":{"action":"stop","zones":["cuisine"]}}
+{"id":"V01","cat":"volume","utterance":"Moins fort","expect":{"action":"volume","volume_direction":"down"}}
+{"id":"V02","cat":"volume","utterance":"Monte un peu le son dans le salon","expect":{"action":"volume","volume_direction":"up","zones":["salon"]}}
+{"id":"V03","cat":"volume","utterance":"Mets le volume à 30 %","expect":{"action":"volume","volume_level":30}}
+{"id":"V04","cat":"volume","utterance":"C'est trop fort dans la chambre","expect":{"action":"volume","volume_direction":"down","zones":["chambre"]}}
+{"id":"MV01","cat":"move","utterance":"Envoie ça dans la cuisine","expect":{"action":"move","zones":["cuisine"]}}
+{"id":"MV02","cat":"move","utterance":"Je passe au bureau, suis moi avec la musique","expect":{"action":"move","zones":["bureau"]}}
+{"id":"MV03","cat":"move","utterance":"Mets la même chose dans le salon aussi","expect":{"action":"move","zones":["salon"]}}
+{"id":"T01","cat":"typo","utterance":"Joue moi Jolen dans le salon","expect":{"action":"play","kind":"song","query":["jolen","jolene"],"zones":["salon"]}}
+{"id":"T02","cat":"typo","utterance":"Met du Beyonce","expect":{"action":"play","kind":"artist","query":["beyonce"],"zones":null}}
+{"id":"T03","cat":"typo","utterance":"joue bohemian rapsody","expect":{"action":"play","kind":"song","query":["bohemian rapsody","bohemian rhapsody"],"zones":null}}
+{"id":"X01","cat":"mixte","utterance":"Play some jazz in the kitchen","expect":{"action":"play","kind":"genre","query":["jazz","some jazz"],"zones":["cuisine"]}}
+{"id":"X02","cat":"mixte","utterance":"Mets Blinding Lights de The Weeknd, loud, dans le salon","expect":{"action":"play","kind":"song","query":["blinding lights"],"artist":["the weeknd","weeknd"],"zones":["salon"]}}
+{"id":"H01","cat":"hors_perimetre","utterance":"Quelle heure est-il ?","expect":{"action":"none"}}
+{"id":"H02","cat":"hors_perimetre","utterance":"Éteins la lumière du salon","expect":{"action":"none"}}
+{"id":"H03","cat":"hors_perimetre","utterance":"Rappelle moi d'acheter du lait","expect":{"action":"none"}}
+{"id":"H04","cat":"hors_perimetre","utterance":"C'est quoi le dernier album de Beyoncé ?","expect":{"action":"none"}}
+{"id":"D01","cat":"difficile","utterance":"Mets ce truc de Dolly Parton, tu sais, Jolene","expect":{"action":"play","kind":"song","query":["jolene"],"artist":["dolly parton"],"zones":null}}
+{"id":"D02","cat":"difficile","utterance":"Pas Jolene, plutôt du Dolly Parton en général","expect":{"action":"play","kind":"artist","query":["dolly parton"],"artist":null,"zones":null}}
+{"id":"D03","cat":"difficile","utterance":"Remets la chanson du film Titanic","expect":{"action":"play","kind":"song","query":["titanic","chanson du film titanic","my heart will go on"],"zones":null}}
+{"id":"D04","cat":"difficile","utterance":"Une radio jazz","expect":{"action":"play","kind":"station","query":["jazz","radio jazz"],"zones":null}}

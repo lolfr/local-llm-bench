@@ -1,0 +1,13 @@
+{
+  "_comment": "Closed zone vocabulary used by llmbench.zone_extract. 'root' means the whole home. Generic French room names; adapt to your own layout.",
+  "root": "home",
+  "aliases": {
+    "home": ["l'appart", "l'appartement", "la maison", "partout", "toute la maison",
+             "tout l'appart", "tout l'appartement", "toutes les pièces", "chaque pièce"],
+    "salon": ["salon", "séjour", "living", "pièce à vivre", "living room"],
+    "chambre": ["chambre", "chambre à coucher", "bedroom"],
+    "cuisine": ["cuisine", "kitchen"],
+    "bureau": ["bureau", "office"],
+    "entree": ["entrée", "couloir"]
+  }
+}

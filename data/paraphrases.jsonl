@@ -1,0 +1,135 @@
+{"id": "P-ART-dire", "cat": "direct", "utterance": "Mets du Nina Simone dans le salon", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais mettre du Nina Simone dans le salon s'il te plaît", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-ques", "cat": "question", "utterance": "Tu peux me passer du Nina Simone au salon ?", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-elli", "cat": "elliptique", "utterance": "Nina Simone, salon", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-hesi", "cat": "hesitant", "utterance": "euh mets... enfin du Nina Simone dans le salon quoi", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-indi", "cat": "indirect", "utterance": "J'aimerais bien ecouter du Nina Simone au salon", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-simp", "cat": "simplifie", "utterance": "musique Nina Simone salon", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-enfa", "cat": "enfantin", "utterance": "Je veux du Nina Simone dans le salon !", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART-fami", "cat": "familier", "utterance": "Balance du Nina Simone au salon", "expect": {"action": "play", "kind": "artist", "query": ["nina simone"], "zones": ["salon"]}}
+{"id": "P-ART2-dire", "cat": "direct", "utterance": "Mets du Miles Davis", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-poli", "cat": "poli", "utterance": "Pourrais-tu mettre du Miles Davis s'il te plaît", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-ques", "cat": "question", "utterance": "Tu peux mettre du Miles Davis ?", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-elli", "cat": "elliptique", "utterance": "du Miles Davis", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-hesi", "cat": "hesitant", "utterance": "euh... du Miles Davis je crois", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-indi", "cat": "indirect", "utterance": "J'ai envie de Miles Davis la", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-simp", "cat": "simplifie", "utterance": "jouer Miles Davis", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-enfa", "cat": "enfantin", "utterance": "Je veux du Miles Davis !", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-ART2-fami", "cat": "familier", "utterance": "Envoie du Miles Davis", "expect": {"action": "play", "kind": "artist", "query": ["miles davis"]}}
+{"id": "P-SON-dire", "cat": "direct", "utterance": "Joue Jolene dans la cuisine", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais jouer Jolene dans la cuisine s'il te plaît", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-ques", "cat": "question", "utterance": "Tu peux jouer Jolene dans la cuisine ?", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-elli", "cat": "elliptique", "utterance": "Jolene, cuisine", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-hesi", "cat": "hesitant", "utterance": "euh... joue Jolene dans la cuisine je pense", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-indi", "cat": "indirect", "utterance": "J'aimerais entendre Jolene dans la cuisine", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-simp", "cat": "simplifie", "utterance": "chanson Jolene cuisine", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-enfa", "cat": "enfantin", "utterance": "Je veux Jolene dans la cuisine !", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-SON-fami", "cat": "familier", "utterance": "Balance Jolene a la cuisine", "expect": {"action": "play", "kind": "song", "query": ["jolene"], "zones": ["cuisine"]}}
+{"id": "P-ALB-dire", "cat": "direct", "utterance": "Mets l'album Kind of Blue", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-poli", "cat": "poli", "utterance": "Pourrais-tu mettre l'album Kind of Blue s'il te plaît", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-ques", "cat": "question", "utterance": "Tu peux mettre l'album Kind of Blue ?", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-elli", "cat": "elliptique", "utterance": "album Kind of Blue", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-hesi", "cat": "hesitant", "utterance": "euh... l'album Kind of Blue voila", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-indi", "cat": "indirect", "utterance": "J'aimerais reecouter l'album Kind of Blue", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-simp", "cat": "simplifie", "utterance": "album Kind of Blue", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-enfa", "cat": "enfantin", "utterance": "Je veux l'album Kind of Blue !", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-ALB-fami", "cat": "familier", "utterance": "Envoie l'album Kind of Blue", "expect": {"action": "play", "kind": "album", "query": ["kind of blue"]}}
+{"id": "P-GEN-dire", "cat": "direct", "utterance": "Mets du jazz", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais mettre du jazz s'il te plaît", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-ques", "cat": "question", "utterance": "Tu peux mettre du jazz ?", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-elli", "cat": "elliptique", "utterance": "du jazz", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-hesi", "cat": "hesitant", "utterance": "euh... du jazz je pense", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-indi", "cat": "indirect", "utterance": "J'aimerais bien du jazz", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-simp", "cat": "simplifie", "utterance": "toi mettre jazz", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-enfa", "cat": "enfantin", "utterance": "Je veux du jazz !", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN-fami", "cat": "familier", "utterance": "Balance du jazz", "expect": {"action": "play", "kind": "genre", "query": ["jazz"]}}
+{"id": "P-GEN2-dire", "cat": "direct", "utterance": "Mets du rock dans la chambre", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-poli", "cat": "poli", "utterance": "Pourrais-tu mettre du rock dans la chambre s'il te plaît", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-ques", "cat": "question", "utterance": "Tu peux mettre du rock dans la chambre ?", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-elli", "cat": "elliptique", "utterance": "du rock, chambre", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-hesi", "cat": "hesitant", "utterance": "euh... du rock dans la chambre plutot", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-indi", "cat": "indirect", "utterance": "J'aimerais du rock dans la chambre", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-simp", "cat": "simplifie", "utterance": "rock chambre", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-enfa", "cat": "enfantin", "utterance": "Je veux du rock dans la chambre !", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-GEN2-fami", "cat": "familier", "utterance": "Envoie du rock dans la chambre", "expect": {"action": "play", "kind": "genre", "query": ["rock"], "zones": ["chambre"]}}
+{"id": "P-MOO-dire", "cat": "direct", "utterance": "Mets quelque chose de calme pour me detendre", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais mettre quelque chose de calme pour me detendre", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-ques", "cat": "question", "utterance": "Tu peux mettre un truc calme pour se detendre ?", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-elli", "cat": "elliptique", "utterance": "un truc calme pour se detendre", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-hesi", "cat": "hesitant", "utterance": "euh... quelque chose de tranquille pour me detendre", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-indi", "cat": "indirect", "utterance": "J'aimerais me detendre un peu", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-simp", "cat": "simplifie", "utterance": "musique calme detente", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-enfa", "cat": "enfantin", "utterance": "Je veux un truc doux pour me detendre !", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO-fami", "cat": "familier", "utterance": "Mets un truc peinard pour decompresser", "expect": {"action": "play", "kind": "mood", "mood": "detente"}}
+{"id": "P-MOO2-dire", "cat": "direct", "utterance": "Mets quelque chose pour me concentrer dans le bureau", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-poli", "cat": "poli", "utterance": "Pourrais-tu mettre quelque chose pour me concentrer dans le bureau", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-ques", "cat": "question", "utterance": "Tu peux mettre un truc pour bosser dans le bureau ?", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-elli", "cat": "elliptique", "utterance": "concentration, bureau", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-hesi", "cat": "hesitant", "utterance": "euh... un truc pour me concentrer au bureau", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-indi", "cat": "indirect", "utterance": "J'ai besoin de me concentrer dans le bureau", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-simp", "cat": "simplifie", "utterance": "musique concentration bureau", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-enfa", "cat": "enfantin", "utterance": "Je veux de la musique pour travailler dans le bureau !", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-MOO2-fami", "cat": "familier", "utterance": "File-moi un truc pour bosser au bureau", "expect": {"action": "play", "kind": "mood", "mood": "concentration", "zones": ["bureau"]}}
+{"id": "P-VUP-dire", "cat": "direct", "utterance": "Monte le son", "expect": {"action": "volume"}}
+{"id": "P-VUP-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais monter le son s'il te plaît", "expect": {"action": "volume"}}
+{"id": "P-VUP-ques", "cat": "question", "utterance": "Tu peux monter le son ?", "expect": {"action": "volume"}}
+{"id": "P-VUP-elli", "cat": "elliptique", "utterance": "plus fort", "expect": {"action": "volume"}}
+{"id": "P-VUP-hesi", "cat": "hesitant", "utterance": "euh... un peu plus fort la", "expect": {"action": "volume"}}
+{"id": "P-VUP-indi", "cat": "indirect", "utterance": "On entend rien", "expect": {"action": "volume"}}
+{"id": "P-VUP-simp", "cat": "simplifie", "utterance": "son plus fort", "expect": {"action": "volume"}}
+{"id": "P-VUP-enfa", "cat": "enfantin", "utterance": "Plus fort !", "expect": {"action": "volume"}}
+{"id": "P-VUP-fami", "cat": "familier", "utterance": "Pousse le son", "expect": {"action": "volume"}}
+{"id": "P-VDN-dire", "cat": "direct", "utterance": "Baisse le son", "expect": {"action": "volume"}}
+{"id": "P-VDN-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais baisser le son s'il te plaît", "expect": {"action": "volume"}}
+{"id": "P-VDN-ques", "cat": "question", "utterance": "Tu peux baisser le son ?", "expect": {"action": "volume"}}
+{"id": "P-VDN-elli", "cat": "elliptique", "utterance": "moins fort", "expect": {"action": "volume"}}
+{"id": "P-VDN-hesi", "cat": "hesitant", "utterance": "euh... un peu moins fort", "expect": {"action": "volume"}}
+{"id": "P-VDN-indi", "cat": "indirect", "utterance": "C'est trop fort la", "expect": {"action": "volume"}}
+{"id": "P-VDN-simp", "cat": "simplifie", "utterance": "son moins fort", "expect": {"action": "volume"}}
+{"id": "P-VDN-enfa", "cat": "enfantin", "utterance": "Moins fort !", "expect": {"action": "volume"}}
+{"id": "P-VDN-fami", "cat": "familier", "utterance": "Baisse un peu le son", "expect": {"action": "volume"}}
+{"id": "P-STO-dire", "cat": "direct", "utterance": "Arrete la musique", "expect": {"action": "stop"}}
+{"id": "P-STO-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais arreter la musique s'il te plaît", "expect": {"action": "stop"}}
+{"id": "P-STO-ques", "cat": "question", "utterance": "Tu peux arreter la musique ?", "expect": {"action": "stop"}}
+{"id": "P-STO-elli", "cat": "elliptique", "utterance": "stop", "expect": {"action": "stop"}}
+{"id": "P-STO-hesi", "cat": "hesitant", "utterance": "euh... coupe ca la musique", "expect": {"action": "stop"}}
+{"id": "P-STO-indi", "cat": "indirect", "utterance": "Ca suffit la musique", "expect": {"action": "stop"}}
+{"id": "P-STO-simp", "cat": "simplifie", "utterance": "musique stop", "expect": {"action": "stop"}}
+{"id": "P-STO-enfa", "cat": "enfantin", "utterance": "Arrete !", "expect": {"action": "stop"}}
+{"id": "P-STO-fami", "cat": "familier", "utterance": "Eteins la musique", "expect": {"action": "stop"}}
+{"id": "P-PAU-dire", "cat": "direct", "utterance": "Mets la musique en pause", "expect": {"action": "pause"}}
+{"id": "P-PAU-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais mettre la musique en pause", "expect": {"action": "pause"}}
+{"id": "P-PAU-ques", "cat": "question", "utterance": "Tu peux mettre en pause ?", "expect": {"action": "pause"}}
+{"id": "P-PAU-elli", "cat": "elliptique", "utterance": "pause", "expect": {"action": "pause"}}
+{"id": "P-PAU-hesi", "cat": "hesitant", "utterance": "euh... pause la musique deux secondes", "expect": {"action": "pause"}}
+{"id": "P-PAU-indi", "cat": "indirect", "utterance": "Attends deux secondes la musique", "expect": {"action": "pause"}}
+{"id": "P-PAU-simp", "cat": "simplifie", "utterance": "musique pause", "expect": {"action": "pause"}}
+{"id": "P-PAU-enfa", "cat": "enfantin", "utterance": "Pause !", "expect": {"action": "pause"}}
+{"id": "P-PAU-fami", "cat": "familier", "utterance": "Mets sur pause", "expect": {"action": "pause"}}
+{"id": "P-NXT-dire", "cat": "direct", "utterance": "Passe a la chanson suivante", "expect": {"action": "next"}}
+{"id": "P-NXT-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais passer a la chanson suivante", "expect": {"action": "next"}}
+{"id": "P-NXT-ques", "cat": "question", "utterance": "Tu peux mettre la suivante ?", "expect": {"action": "next"}}
+{"id": "P-NXT-elli", "cat": "elliptique", "utterance": "suivant", "expect": {"action": "next"}}
+{"id": "P-NXT-hesi", "cat": "hesitant", "utterance": "euh... la suivante plutot", "expect": {"action": "next"}}
+{"id": "P-NXT-indi", "cat": "indirect", "utterance": "J'aime pas cette chanson", "expect": {"action": "next"}}
+{"id": "P-NXT-simp", "cat": "simplifie", "utterance": "chanson suivante", "expect": {"action": "next"}}
+{"id": "P-NXT-enfa", "cat": "enfantin", "utterance": "La suivante !", "expect": {"action": "next"}}
+{"id": "P-NXT-fami", "cat": "familier", "utterance": "Zappe cette chanson", "expect": {"action": "next"}}
+{"id": "P-PRV-dire", "cat": "direct", "utterance": "Reviens a la chanson precedente", "expect": {"action": "previous"}}
+{"id": "P-PRV-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais revenir a la chanson precedente", "expect": {"action": "previous"}}
+{"id": "P-PRV-ques", "cat": "question", "utterance": "Tu peux remettre la precedente ?", "expect": {"action": "previous"}}
+{"id": "P-PRV-elli", "cat": "elliptique", "utterance": "precedent", "expect": {"action": "previous"}}
+{"id": "P-PRV-hesi", "cat": "hesitant", "utterance": "euh... reviens en arriere d'une chanson", "expect": {"action": "previous"}}
+{"id": "P-PRV-indi", "cat": "indirect", "utterance": "J'aurais bien reecoute celle d'avant", "expect": {"action": "previous"}}
+{"id": "P-PRV-simp", "cat": "simplifie", "utterance": "chanson precedente", "expect": {"action": "previous"}}
+{"id": "P-PRV-enfa", "cat": "enfantin", "utterance": "Celle d'avant !", "expect": {"action": "previous"}}
+{"id": "P-PRV-fami", "cat": "familier", "utterance": "Remets celle d'avant", "expect": {"action": "previous"}}
+{"id": "P-MOV-dire", "cat": "direct", "utterance": "Deplace la musique dans la cuisine", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-poli", "cat": "poli", "utterance": "Est-ce que tu pourrais deplacer la musique dans la cuisine", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-ques", "cat": "question", "utterance": "Tu peux envoyer la musique dans la cuisine ?", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-elli", "cat": "elliptique", "utterance": "la musique, cuisine", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-hesi", "cat": "hesitant", "utterance": "euh... mets ca dans la cuisine plutot", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-indi", "cat": "indirect", "utterance": "Je vais en cuisine, fais suivre la musique", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-simp", "cat": "simplifie", "utterance": "musique vers cuisine", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-enfa", "cat": "enfantin", "utterance": "La musique dans la cuisine !", "expect": {"action": "move", "zones": ["cuisine"]}}
+{"id": "P-MOV-fami", "cat": "familier", "utterance": "Bascule le son en cuisine", "expect": {"action": "move", "zones": ["cuisine"]}}

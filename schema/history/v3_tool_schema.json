@@ -1,0 +1,93 @@
+{
+  "type": "function",
+  "function": {
+    "name": "music_intent",
+    "description": "Extrait l'intention musicale d'une phrase en français. Ne résout rien : copie les titres, artistes, albums tels qu'ils apparaissent. Si la phrase ne concerne pas la musique, action = none.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "play",
+            "pause",
+            "resume",
+            "next",
+            "previous",
+            "stop",
+            "volume",
+            "move",
+            "none"
+          ],
+          "description": "play = lancer quelque chose ; resume = reprendre après pause ; next = passer / sauter / chanson suivante ; move = déplacer la lecture en cours vers d'autres zones ; volume = changer le volume seulement ; none = hors périmètre"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "song",
+            "artist",
+            "album",
+            "playlist",
+            "genre",
+            "mood",
+            "station"
+          ],
+          "description": "Obligatoire si action = play. song = un titre précis ; artist = 'du X', 'de la Beyoncé', un nom d'artiste sans titre ; album = un album nommé ; playlist = une playlist nommée ; genre = punk, jazz, classique… ; mood = une ambiance ou un besoin (dormir, se concentrer, faire la fête) ; station = radio/station."
+        },
+        "query": {
+          "type": "string",
+          "description": "Le titre, l'artiste, l'album, la playlist ou le genre, recopié depuis la phrase. Vide si kind = mood."
+        },
+        "artist": {
+          "type": "string",
+          "description": "Uniquement quand la phrase donne à la fois un titre (ou album) ET un artiste. Sinon absent."
+        },
+        "mood": {
+          "type": "string",
+          "enum": [
+            "sommeil",
+            "reveil",
+            "concentration",
+            "detente",
+            "fete",
+            "sport",
+            "cuisine"
+          ],
+          "description": "Uniquement si kind = mood."
+        },
+        "zones": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "salon",
+              "chambre",
+              "cuisine",
+              "bureau",
+              "terrasse",
+              "partout"
+            ]
+          },
+          "description": "Zones nommées dans la phrase, aussi quand l'action est volume, stop, pause ou move. salon = séjour, living, pièce à vivre ; chambre = chambre à coucher ; partout = toute la maison. Absent si aucune zone n'est nommée."
+        },
+        "volume_direction": {
+          "type": "string",
+          "enum": [
+            "up",
+            "down"
+          ],
+          "description": "Uniquement si action = volume : plus fort / moins fort."
+        },
+        "volume_level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Uniquement si un niveau explicite est donné (ex. 'à 30 %')."
+        }
+      },
+      "required": [
+        "action"
+      ]
+    }
+  }
+}

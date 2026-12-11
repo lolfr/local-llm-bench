@@ -1,0 +1,63 @@
+{
+  "type": "function",
+  "function": {
+    "name": "music_intent",
+    "description": "Extrait l'intention musicale d'une phrase en français. Ne résout rien : copie les titres, artistes, albums tels qu'ils apparaissent. Si la phrase ne concerne pas la musique, action = none.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "play",
+            "pause",
+            "resume",
+            "next",
+            "previous",
+            "stop",
+            "volume",
+            "move",
+            "none"
+          ],
+          "description": "play = lancer quelque chose ; resume = reprendre après pause ; move = déplacer la lecture en cours vers d'autres zones (rien de nouveau à jouer) ; next / previous = chanson suivante / précédente ; volume = changer le volume seulement ; none = hors périmètre"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "song",
+            "artist",
+            "album",
+            "playlist",
+            "genre",
+            "mood"
+          ],
+          "description": "Obligatoire si action = play. song = un titre précis ; artist = 'du X', 'de la Beyoncé', un nom d'artiste sans titre ; album = un album nommé ; playlist = une playlist nommée ; genre = punk, jazz, classique… ; mood = une ambiance ou un besoin (dormir, se concentrer, faire la fête)."
+        },
+        "query": {
+          "type": "string",
+          "description": "Le titre, l'artiste, l'album, la playlist ou le genre, recopié depuis la phrase. Vide si kind = mood."
+        },
+        "artist": {
+          "type": "string",
+          "description": "Uniquement quand la phrase donne à la fois un titre (ou album) ET un artiste. Sinon absent."
+        },
+        "mood": {
+          "type": "string",
+          "enum": [
+            "sommeil",
+            "reveil",
+            "concentration",
+            "detente",
+            "fete",
+            "sport",
+            "cuisine"
+          ],
+          "description": "Uniquement si kind = mood."
+        }
+      },
+      "required": [
+        "action"
+      ]
+    }
+  }
+}

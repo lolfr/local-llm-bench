@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local configuration (may contain endpoints or key variable names)
+config/models.toml
+.env
+.env.*
+
+# New evaluation runs (reference results live in results/reference/)
+results/runs/
+
+# Model files and server logs
+*.gguf
+*.log
+
+# Not for publication
+PORTFOLIO-NOTES.md
+
+.DS_Store

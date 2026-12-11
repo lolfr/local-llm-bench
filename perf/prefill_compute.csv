@@ -1,0 +1,5 @@
+model,architecture,active_params_billion,prefill_tok_s,runtime,measured_on,in_fit,note
+bonsai-8b,dense,8,208,llama.cpp fork (llama-server),2026-09-18,1,asymptote on a 1435-token prompt
+bonsai-8b,dense,8,224,llama.cpp fork (llama-server),2026-09-18,1,prefix-cache bench
+bonsai-27b,dense,27,57,llama.cpp fork (llama-server),2026-09-18,1,648-token cold prompt (11.34 s)
+gemma4-26b-a4b,MoE,4,320,Ollama,2026-09-19,0,out-of-sample check (nominal active parameters)

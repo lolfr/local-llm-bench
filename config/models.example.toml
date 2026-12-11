@@ -1,0 +1,32 @@
+# Copy to config/models.toml and adapt. Every model is served by an
+# OpenAI-compatible endpoint with tool-calling support:
+#   llama.cpp `llama-server --jinja`, mlx_lm.server, Ollama (/v1), LM Studio, vLLM...
+# One port per model, or the same server restarted between passes.
+# Same temperature / max_tokens / tool_choice for everyone: compare sessions, not configurations.
+#
+# Shortcut without any file: LLM_BASE_URL=http://localhost:8080/v1 python3 -m llmbench run
+[defaults]
+temperature = 0.0
+max_tokens = 300
+tool_choice = "auto"
+timeout = 120
+
+[[models]]
+name = "bonsai-8b-q2_0-lcpp"          # label written into result files
+base_url = "http://localhost:8090/v1"
+model = "bonsai-q2_0.gguf"
+
+[[models]]
+name = "bonsai-27b-q2_0-lcpp"
+base_url = "http://localhost:8095/v1"
+model = "bonsai-27b-q2_0.gguf"
+# This model reasons by default (about 200 hidden tokens, up to 67 s per call under load).
+# The benchmark evaluates extraction, not reasoning: switch it off, and CHECK the latency,
+# not the token counter (see docs/FINDINGS.md, "configuration traps").
+extra = { chat_template_kwargs = { enable_thinking = false } }
+
+[[models]]
+name = "hosted-model"
+base_url = "https://api.example.com/v1"
+model = "some-model-id"
+api_key_env = "MY_PROVIDER_API_KEY"   # the key is read from this environment variable
